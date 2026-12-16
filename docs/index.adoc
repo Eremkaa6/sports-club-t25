@@ -1,0 +1,19 @@
+= Т25. Спортивный клуб
+:lang: ru
+:!webfonts:
+:toc:
+:sectnums:
+:bundle:
+:relfileprefix:
+:relfilesuffix: .html
+:imagesdir: images
+
+Практика 6. Документация как код
+
+include::requirements.adoc[leveloffset=+1]
+
+include::model.adoc[leveloffset=+1]
+
+include::interface.adoc[leveloffset=+1]
+
+include::decision.adoc[leveloffset=+1]
